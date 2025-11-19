@@ -1,0 +1,10 @@
+dev-requirements.txt
+pyproject.toml
+apple/__init__.py
+apple/__main__.py
+apple.egg-info/PKG-INFO
+apple.egg-info/SOURCES.txt
+apple.egg-info/dependency_links.txt
+apple.egg-info/requires.txt
+apple.egg-info/top_level.txt
+tests/test_apple.py
