@@ -24,3 +24,12 @@ name = ' sting '
 print(name.rstrip())
 print(name.lstrip())
 print(name.strip())
+
+#Prefixces
+
+std_1 = 'uwucst21001'
+std_2 = 'uwucst21002'
+
+prefix = 'uwucst21'
+
+print(std_1.removeprefix('uwucst21'), std_2.removeprefix(prefix))
