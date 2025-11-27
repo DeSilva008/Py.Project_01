@@ -17,3 +17,10 @@ print(f"Hellow, {full_name.title()}!")
 
 messege = f"Hellow, {full_name.upper()}!!"
 print(messege)
+
+#Whitespaces- strip
+
+name = ' sting '
+print(name.rstrip())
+print(name.lstrip())
+print(name.strip())
